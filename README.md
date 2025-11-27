@@ -2,6 +2,31 @@
 
 Sistema web completo de inteligência de dados desenvolvido para microempresas locais, permitindo análise de vendas, controle de estoque, gestão de desperdício e insights estratégicos através da Curva ABC.
 
+
+# 📸 Demonstração Visual
+
+Veja abaixo exemplos das principais telas do sistema InteligênciaDados:
+
+## Dashboard
+
+<img width="1915" height="1002" alt="image" src="https://github.com/user-attachments/assets/08a39753-eef4-4914-9726-7722d83e635f" />
+
+## Vendas
+<img width="1915" height="1002" alt="image" src="https://github.com/user-attachments/assets/1c93299a-1ecf-4fc5-ab83-987f748e39f3" />
+
+
+## Estoque
+<img width="1915" height="1002" alt="image" src="https://github.com/user-attachments/assets/c79134b7-b194-41b8-a5fd-a1df3b147d37" />
+
+
+## Desperdício
+<img width="1915" height="1002" alt="image" src="https://github.com/user-attachments/assets/a488111a-6de7-4011-b91e-f986ed7df201" />
+
+
+## Análises Avançadas
+<img width="1915" height="1002" alt="image" src="https://github.com/user-attachments/assets/5227fc72-047b-4a22-8f12-df28fbba5882" />
+
+
 ## 🎯 Sobre o Projeto
 
 Este projeto foi desenvolvido como parte do **Projeto de Extensão: Inteligência de Dados para Microempresas Locais**, visando:
